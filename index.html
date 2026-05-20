@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/PAGINA-DE-PERFIL/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"/>
+
+    <title>Pagina de Perfil</title>
+</head>
+<body>
+    <!--NAVBAR-->
+    <nav class="flex">
+        <a href="#">Perfil</a>
+        <ul class="flex">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Mi Perfil</a></li>
+            <li><a href="#">Encontrar Conexiones</a></li>
+            </ul>
+            <button id="sesion">Cerrar Sesión</button>
+    </nav>
+    <main class="flex">
+        <!---Contenido de la columna a la izquierda-->
+        <section class="izq">
+            <!--Tarjeta de usuario-->
+            <div class="bloque">
+                <div class="tu_header"></div>
+                <div class="tu_content">
+                    <img src="/clase-5/AYUDANTIA/PROYECTO-IMAGENES/media/1c1c61dfea67529b8b7c2ae7e8a6093d.png" alt="Foto perfil tarjeta de usuario" id="profilePic">
+                    <h1>Cinnamoroll</h1>
+                    <p class="ubicacion">Okinawa, Japón</p>
+                    <p class="atributos">Especialista en siestas en las nubes | Chef de bebidas de canela | Embajador de lo kawaii </p>
+                    <p class="bio">Apasionado por las nubes suaves y las bebidas calientes. Cuando no está sobrevolando el cielo con sus orejas, lo encuentras en el Café Cinnamon disfrutando de un buen rol de canela. Tímido al principio, pero el más leal de los amigos.</p>
+                    <span class="material-symbols-outlined">settings</span>
+                    <a href="#">Edit Profile</a>
+                </div>
+            </div>
+            <!--Education-->
+            <div class="bloque-edu">
+                <h2>Education</h2> 
+                    <p class="edu-lugar">Academia de las Nubes</p>
+                    <p class="edu-fecha">Mar 2018 - Dic 2019</p>
+                    <p class="edu-desc">Especialización en vuelo con orejas largas y detección de corrientes de viento cálidas. </p>
+                    <br>
+                    <p class="edu-lugar">Café Cinnamon - Certificado en Panadería Kawaii y Barismo</p>
+                    <p class="edu-fecha">Ene 2020 - Jun 2021</p>
+                    <p class="edu-desc">Dominio del arte del rol de canela, latte art en forma de nube y atención al cliente con máxima ternura.</p>
+                </div>
+            </section>
+        <!--Contenido de la columna a la derecha-->
+            <section class="der">
+            <!--Solicitudes de contacto-->
+                <div class="bloque">
+                <h2>Solicitudes de Conexión (2)</h2>
+                <div class="solicitud-item">
+                    <img src="/PAGINA-DE-PERFIL/media/1806020be5bd6649726e0bdcc5acfdfa.jpg" alt="My-Melody">
+                    <span class="solicitud-nombre">My Melody</span>
+                    <div class="solicitud-btn">
+                        <button class="btn-aceptar"><span class="material-symbols-outlined">check</span></button>
+                        <button class="btn-rechazar"><span class="material-symbols-outlined">close</span></button>
+                    </div>
+                </div>
+                <div class="solicitud-item">
+                    <img src="/PAGINA-DE-PERFIL/media/pompompurin.jpg" alt="Pompompurin">
+                    <span class="solicitud-nombre">Pompompurin</span>
+                    <div class="solicitud-btn">
+                        <button class="btn-aceptar"><span class="material-symbols-outlined">check</span></button>
+                        <button class="btn-rechazar"><span class="material-symbols-outlined">close</span></button>
+                    </div>
+                </div>
+            </div>
+            <!--Contactos-->
+        <div class="bloque">
+                <h2>Tus Conexiones (500+)</h2>
+                <div class="conexiones-lista">
+                    <div class="conexion-item">
+                    <img src="/PAGINA-DE-PERFIL/media/keroppi.jpg" alt="Keroppi"><span>Keroppi</span></div>
+                <div class="conexion-item"><img src="/PAGINA-DE-PERFIL/media/hellokitty.png" alt="Hello-Kitty"><span>Hello Kitty</span></div>
+                <div class="conexion-item"><img src="/PAGINA-DE-PERFIL/media/pochacco.jpg" alt="Pochacco"><span>Pochacco</span></div>
+                <div class="conexion-item"><img src="/PAGINA-DE-PERFIL/media/littletwinstars.jpg" alt="Little-Twin-Stars"><span>Little Twin Stars</span></div>
+                <div class="conexion-item"><img src="/PAGINA-DE-PERFIL/media/tuxedosam.jpg" alt="Tuxedosam"><span>Tuxedosam</span></div>
+                <div class="conexion-item"><img src="/PAGINA-DE-PERFIL/media/kuromi.png" alt="KUROMI"><span>Kuromi</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+</body>
+</html>
